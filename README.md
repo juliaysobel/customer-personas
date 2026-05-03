@@ -4,7 +4,6 @@ A data-driven customer segmentation tool that takes any transaction-level datase
 
 Built as a personal project extending work done in a postgraduate AI program, grounded in prior experience doing UX research.
 
-**Live demo:** *(coming soon — deploying shortly)*  
 **Current version:** v2.2  
 **Status:** WIP (!) - v2.2 functional and tested on retail and restaurant datasets, v3 in planning
 
