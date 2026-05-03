@@ -3,6 +3,7 @@
 A data-driven customer segmentation tool that takes any transaction-level dataset and outputs behavioral customer clusters automatically.
 
 **Current version:** v2.2  
+**Deployed:** https://customer-personas.streamlit.app/
 **Status:** WIP - functional and tested on retail and restaurant datasets, v3 (with UI and LLM use) in planning  
 
 ---
